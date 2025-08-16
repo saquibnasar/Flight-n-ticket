@@ -1,0 +1,23 @@
+@import "tailwindcss";
+@layer base {
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6,
+  p,
+  input {
+    font-family: "roboto", sans-serif;
+  }
+  body {
+    background: #ffffff;
+  }
+}
+
+@theme {
+  --color-light-green: #61ce70;
+  --color-astronaut: #273272;
+  --color-deep-navy: #000a3f;
+  --color-medium-gray: #7a7a7a;
+}
